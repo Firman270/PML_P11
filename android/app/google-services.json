@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "754390900142",
+    "firebase_url": "https://flutter-mahasiswa-realti-3c6c7-default-rtdb.firebaseio.com",
+    "project_id": "flutter-mahasiswa-realti-3c6c7",
+    "storage_bucket": "flutter-mahasiswa-realti-3c6c7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:754390900142:android:19b6e5f928737fd6797c3f",
+        "android_client_info": {
+          "package_name": "com.example.flutter_mahasiswa_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCR18Tz77WGKYSfyasTi3ez-UKQj2-Jg0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
